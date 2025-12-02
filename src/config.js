@@ -1,0 +1,3 @@
+export const baseUrl = import.meta.env.VITE_BASE_URL
+export const vendorToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGJjZmMxZDhiYzQxYTQwY2Y2M2JhNCIsImVtYWlsIjoidGltaWViYWJzKzFAZ21haWwuY29tIiwicm9sZSI6IkJ1c2luZXNzIiwidHlwZSI6IkJ1c2luZXNzIiwiaWF0IjoxNzYzMTA2NTgwLCJleHAiOjE3NjU2OTg1ODB9.ab_uVU6N1kASvFk3hlUYEzayAg2_96nn0yB6NZBvjcs"
+export const customerToken = localStorage.getItem("token") || ""
